@@ -1,0 +1,7 @@
+figure-male.glb, figure-female.glb
+
+Converted from "BodyChan - BodyKun | Posable Drawing Figures" by vinchau,
+https://blendswap.com/blend/23521 — released under CC0 1.0 (public domain),
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Changes: exported from Blender with deform bones only, materials removed.
