@@ -58,6 +58,7 @@ Karasugi is free to download and use; see [LICENSE.md](LICENSE.md). It includes 
 | [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2) (small) | depth for pose search | Apache-2.0 |
 | [CLIP](https://github.com/openai/CLIP) ViT-B/32 | tag suggestions | MIT |
 | [SAM 3D Body](https://github.com/facebookresearch/sam-3d-body) (optional download, [ONNX export](https://github.com/Setael/karasugi-models)) | whole-body 3D for copying a pose | SAM License |
+| [GNM](https://github.com/google/GNM) face landmarks (small) and 3D head | the Reilly rhythm lines on pictures, head angle search | Apache-2.0 |
 | [ONNX Runtime](https://onnxruntime.ai) | running the models | MIT |
 | [BodyChan / BodyKun](https://blendswap.com/blend/23521) by vinchau | the mannequin | CC0 1.0 |
 | [Potta One](https://github.com/go108go/Potta), [New Tegomin](https://github.com/nagamaki008/NewTegomin) | the logo lettering | SIL OFL 1.1 |
